@@ -1,0 +1,9 @@
+streamlit
+pyrebase4
+transformers
+torch
+speechrecognition
+pyaudio
+requests
+pandas
+plotly
